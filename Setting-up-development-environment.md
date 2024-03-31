@@ -1,0 +1,9 @@
+- Install and configure git
+- Install VS Code
+- Configure VS Code for frontend development
+  - Create `ReactTypescript.code-profile` file with below content
+    ```
+    {"name":"ReactTypescript","settings":"{\"settings\":\"{\\n  \\\"files.autoSave\\\": \\\"onFocusChange\\\",\\n  \\\"editor.defaultFormatter\\\": \\\"esbenp.prettier-vscode\\\",\\n  \\\"editor.formatOnSave\\\": true,\\n  \\\"eslint.run\\\": \\\"onSave\\\",\\n  \\\"editor.linkedEditing\\\": true\\n}\\n\"}","snippets":"{\"snippets\":{\"react-typescript.code-snippets\":\"{\\n\\t\\\"Typescript React Function Component\\\": {\\n\\t  \\\"prefix\\\": \\\"fc\\\",\\n\\t  \\\"body\\\": [\\n\\t\\t\\\"import { FC } from 'react'\\\",\\n\\t\\t\\\"\\\",\\n\\t\\t\\\"interface ${TM_FILENAME_BASE}Props {\\\",\\n\\t\\t\\\"  $1\\\",\\n\\t\\t\\\"}\\\",\\n\\t\\t\\\"\\\",\\n\\t\\t\\\"const $TM_FILENAME_BASE: FC<${TM_FILENAME_BASE}Props> = ({$2}) => {\\\",\\n\\t\\t\\\"  return <div>$TM_FILENAME_BASE</div>\\\",\\n\\t\\t\\\"}\\\",\\n\\t\\t\\\"\\\",\\n\\t\\t\\\"export default $TM_FILENAME_BASE\\\"\\n\\t  ],\\n\\t  \\\"description\\\": \\\"Typescript React Function Component\\\"\\n\\t}\\n  }\\n  \"}}","extensions":"[{\"identifier\":{\"id\":\"dbaeumer.vscode-eslint\",\"uuid\":\"583b2b34-2c1e-4634-8c0b-0b82e283ea3a\"},\"displayName\":\"ESLint\"},{\"identifier\":{\"id\":\"esbenp.prettier-vscode\",\"uuid\":\"96fa4707-6983-4489-b7c5-d5ffdfdcce90\"},\"displayName\":\"Prettier - Code formatter\"},{\"identifier\":{\"id\":\"streetsidesoftware.code-spell-checker\",\"uuid\":\"f6dbd813-b0a0-42c1-90ea-10dde9d925a7\"},\"displayName\":\"Code Spell Checker\"}]"}
+    ```
+  - Import `ReactTypescript.code-profile` to VS Code using `Settings > Profiles > Import Profile` option
+  - Switch to `ReactTypescript` profile from `Settings > Profiles > ReactTypescript`
