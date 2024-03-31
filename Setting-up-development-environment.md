@@ -1,4 +1,5 @@
 - Install and configure git
+- Install latest `Node.js` using `nvm`
 - Install VS Code
 - Configure VS Code for frontend development
   - Create `ReactTypescript.code-profile` file with below content
